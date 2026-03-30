@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+cache/
+*.json
+output/*.csv
+output/*.png
+logs/
+*.log
+.env
+venv/
+.venv/
