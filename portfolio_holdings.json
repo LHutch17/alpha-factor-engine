@@ -1,0 +1,204 @@
+{
+  "last_updated": "2026-04-05 19:17",
+  "holdings": {
+    "ABBV": {
+      "buy_price": 213.7826,
+      "buy_date": "2026-04-05",
+      "original_score": 94.44444444444444,
+      "original_quality_z": 1.9829690110324956,
+      "original_growth_z": -0.3568883193501228,
+      "original_momentum_z": -0.5755752627994628,
+      "original_value_z": 0.1282550014932164,
+      "original_risk_z": 0.871491795962656,
+      "original_earnings_z": -0.19556479700386203
+    },
+    "BP.L": {
+      "buy_price": 596.3705,
+      "buy_date": "2026-04-05",
+      "original_score": 22.22222222222222,
+      "original_quality_z": -0.42075372076552836,
+      "original_growth_z": -0.4255132649451787,
+      "original_momentum_z": -0.22951444348382133,
+      "original_value_z": 0.1390631116811653,
+      "original_risk_z": 1.119553222563647,
+      "original_earnings_z": -0.4423541709575628
+    },
+    "RR.L": {
+      "buy_price": 1088.154,
+      "buy_date": "2026-04-05",
+      "original_score": 38.88888888888889,
+      "original_quality_z": 0.18254531721654632,
+      "original_growth_z": -0.39356787659735304,
+      "original_momentum_z": -0.47036134517515876,
+      "original_value_z": -0.04565010278536533,
+      "original_risk_z": 0.16656784227111757,
+      "original_earnings_z": -0.3342265396432019
+    },
+    "JXN": {
+      "buy_price": 105.9002,
+      "buy_date": "2026-04-05",
+      "original_score": 88.88888888888889,
+      "original_quality_z": 0.03662620858712165,
+      "original_growth_z": 2.088782879878118,
+      "original_momentum_z": -0.5013150396693455,
+      "original_value_z": 0.22890814200288495,
+      "original_risk_z": 0.17933791793228648,
+      "original_earnings_z": 0.8492417459059445
+    },
+    "INTC": {
+      "buy_price": 42.1774,
+      "buy_date": "2026-04-05",
+      "original_score": 33.33333333333333,
+      "original_quality_z": -0.3920058333349057,
+      "original_growth_z": -0.29241185858202956,
+      "original_momentum_z": -0.1855670689408562,
+      "original_value_z": -0.2922988516976027,
+      "original_risk_z": -0.2021317449298241,
+      "original_earnings_z": 0.8024853248555284
+    },
+    "NTDOF": {
+      "buy_price": 56.905,
+      "buy_date": "2026-04-05",
+      "original_score": 83.33333333333334,
+      "original_quality_z": 1.2136103195350303,
+      "original_growth_z": -0.2090471280548692,
+      "original_momentum_z": -0.6858733884836289,
+      "original_value_z": 0.04074332390136437,
+      "original_risk_z": 0.6936365449066177,
+      "original_earnings_z": 0.0
+    },
+    "PSX": {
+      "buy_price": 183.4355,
+      "buy_date": "2026-04-05",
+      "original_score": 55.55555555555556,
+      "original_quality_z": -0.44215081248990395,
+      "original_growth_z": 1.0309169288751103,
+      "original_momentum_z": -0.2558402600796561,
+      "original_value_z": 0.13766357035396345,
+      "original_risk_z": 0.5654064072399707,
+      "original_earnings_z": -0.5301786512051113
+    },
+    "WDC": {
+      "buy_price": 260.6657,
+      "buy_date": "2026-04-05",
+      "original_score": 77.77777777777779,
+      "original_quality_z": 0.2447673673819737,
+      "original_growth_z": -0.3627177314507053,
+      "original_momentum_z": 0.6970746345690811,
+      "original_value_z": 0.025356354193264485,
+      "original_risk_z": -0.5003151983195602,
+      "original_earnings_z": -0.24266966328414546
+    },
+    "EQX": {
+      "buy_price": 13.5162,
+      "buy_date": "2026-04-05",
+      "original_score": 72.22222222222221,
+      "original_quality_z": 0.12695697643445153,
+      "original_growth_z": 0.14271406684953836,
+      "original_momentum_z": -0.28429846444495765,
+      "original_value_z": 0.18928163931214426,
+      "original_risk_z": -0.7099075483041457,
+      "original_earnings_z": 0.06258323242584457
+    },
+    "CIEN": {
+      "buy_price": 372.3242,
+      "buy_date": "2026-04-05",
+      "original_score": 16.666666666666664,
+      "original_quality_z": -0.19723180005274624,
+      "original_growth_z": -0.3060323983914026,
+      "original_momentum_z": 0.9158088773202864,
+      "original_value_z": -0.3729811002816036,
+      "original_risk_z": -0.028066530091106184,
+      "original_earnings_z": -0.6555146281427668
+    },
+    "KNTK": {
+      "buy_price": 48.001,
+      "buy_date": "2026-04-05",
+      "original_score": 44.44444444444444,
+      "original_quality_z": -0.12899622863033947,
+      "original_growth_z": -0.03065959123257947,
+      "original_momentum_z": -0.3624374478878618,
+      "original_value_z": 0.02919137914088847,
+      "original_risk_z": 0.28378382910440597,
+      "original_earnings_z": -0.13031333802642772
+    },
+    "NET": {
+      "buy_price": 200.5099,
+      "buy_date": "2026-04-05",
+      "original_score": 5.555555555555555,
+      "original_quality_z": -0.6773715564842828,
+      "original_growth_z": -0.2928641716541061,
+      "original_momentum_z": -0.4142745687305046,
+      "original_value_z": -0.39181827137424985,
+      "original_risk_z": -0.6208201184465432,
+      "original_earnings_z": -0.3019832060059279
+    },
+    "CRWD": {
+      "buy_price": 388.8588,
+      "buy_date": "2026-04-05",
+      "original_score": 50.0,
+      "original_quality_z": -0.4896266541678574,
+      "original_growth_z": -0.27838630168374784,
+      "original_momentum_z": -0.6077979102887816,
+      "original_value_z": 0.5459441345237408,
+      "original_risk_z": 0.31870230202060557,
+      "original_earnings_z": -0.10248642821098847
+    },
+    "LITE": {
+      "buy_price": 677.3846,
+      "buy_date": "2026-04-05",
+      "original_score": 61.111111111111114,
+      "original_quality_z": -0.2517737946211312,
+      "original_growth_z": -0.2279118700182814,
+      "original_momentum_z": 2.1111022249235214,
+      "original_value_z": -0.4388675981688631,
+      "original_risk_z": -1.0856627949907107,
+      "original_earnings_z": -0.5117048377974475
+    },
+    "CSGP": {
+      "buy_price": 41.1212,
+      "buy_date": "2026-04-05",
+      "original_score": 66.66666666666666,
+      "original_quality_z": -0.3836181345726247,
+      "original_growth_z": 0.4089118152380482,
+      "original_momentum_z": -0.8551446429906945,
+      "original_value_z": -0.006927695022032818,
+      "original_risk_z": 0.4551041438111843,
+      "original_earnings_z": 1.2309003081149985
+    },
+    "SNDK": {
+      "buy_price": 606.5799,
+      "buy_date": "2026-04-05",
+      "original_score": 100.0,
+      "original_quality_z": 0.3101069828081812,
+      "original_growth_z": -0.15161824971653276,
+      "original_momentum_z": 2.720492612451325,
+      "original_value_z": 0.1558788598729715,
+      "original_risk_z": -0.44395231150107617,
+      "original_earnings_z": 0.08797227678547473
+    },
+    "BA": {
+      "buy_price": 196.3392,
+      "buy_date": "2026-04-05",
+      "original_score": 11.11111111111111,
+      "original_quality_z": -0.48216006503473563,
+      "original_growth_z": -0.2720612231060828,
+      "original_momentum_z": -0.5422828544477867,
+      "original_value_z": -0.18295684093119102,
+      "original_risk_z": -1.0022900171941473,
+      "original_earnings_z": 0.604563197967265
+    },
+    "GTLS": {
+      "buy_price": 206.8258,
+      "buy_date": "2026-04-05",
+      "original_score": 27.77777777777778,
+      "original_quality_z": -0.23189358284174633,
+      "original_growth_z": -0.07164570605782392,
+      "original_momentum_z": -0.4741956518416968,
+      "original_value_z": 0.1112149437853058,
+      "original_risk_z": -0.06043774203537636,
+      "original_earnings_z": -0.19074982577761365
+    }
+  },
+  "last_rescore": "2026-04-05 19:17"
+}
